@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+<defs><radialGradient id="b" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#1c4d54"/><stop offset="1" stop-color="#071318"/></radialGradient>
+<linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#66f0dd"/><stop offset="1" stop-color="#ffb95f"/></linearGradient>
+<filter id="soft"><feGaussianBlur stdDeviation="10"/></filter></defs>
+<rect width="400" height="400" fill="url(#b)"/>
+<circle cx="300" cy="90" r="110" fill="#50e6d2" opacity=".22" filter="url(#soft)"/>
+<circle cx="70" cy="320" r="100" fill="#ffb45c" opacity=".18" filter="url(#soft)"/>
+<g stroke="#d7f8fb" stroke-opacity=".3" stroke-width="3"><path d="M40 0 L-50 230"/><path d="M130 0 L40 230"/><path d="M220 0 L130 230"/><path d="M310 0 L220 230"/><path d="M390 0 L300 230"/></g>
+<path d="M92 400 Q94 286 142 236 Q184 194 200 194 Q216 194 258 236 Q306 286 308 400Z" fill="#071216"/>
+<path d="M118 400 Q120 250 200 162 Q280 250 282 400Z" fill="#0c1d23"/>
+<path d="M200 162 Q135 232 132 336 Q132 370 146 400 H186 Q158 330 174 252 Q188 206 200 162Z" fill="#1f4850" opacity=".65"/>
+<ellipse cx="200" cy="268" rx="54" ry="66" fill="#03080a"/>
+<path d="M152 330 Q200 360 248 330 L270 400 H130Z" fill="#08161b"/>
+<path d="M158 286 Q172 368 200 400" stroke="url(#rim)" stroke-width="4" fill="none" opacity=".8"/>
+<path d="M260 192 Q288 240 288 306" stroke="#53dccc" stroke-width="4" fill="none" opacity=".55"/>
+<g fill="#9cefe5"><circle cx="330" cy="200" r="3"/><circle cx="68" cy="128" r="2.5"/><circle cx="340" cy="320" r="2"/></g>
+<rect x="0" y="368" width="400" height="32" fill="#04090b" opacity=".7"/>
+</svg>

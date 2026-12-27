@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 160">
+<g transform="translate(20 22)"><circle cx="58" cy="58" r="54" fill="#0d2c33" stroke="#2b666b" stroke-width="2"/><path d="M22 78 Q50 28 76 54 Q96 72 108 26" stroke="#ffbe68" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M34 88 Q60 58 84 70 Q98 78 108 58" stroke="#49e5d1" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+<text x="154" y="74" font-family="Lato, DejaVu Sans, sans-serif" font-weight="900" font-size="38" fill="#f4faf9" letter-spacing="1">INSTITUTO</text>
+<text x="154" y="114" font-family="Lato, DejaVu Sans, sans-serif" font-weight="900" font-size="38" fill="#ffbe68" letter-spacing="7">AURORA</text>
+<text x="156" y="138" font-family="DejaVu Sans Mono, monospace" font-size="12" fill="#75aeb5" letter-spacing="3">PORTO CLARO · DESDE 2012</text>
+</svg>

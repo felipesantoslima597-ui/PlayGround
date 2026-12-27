@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<defs><radialGradient id="lamp" cx=".7" cy=".2" r=".8"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".3"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="700" fill="#071014"/>
+<g transform="rotate(-1.5 450 350)">
+<rect x="110" y="40" width="680" height="620" rx="4" fill="#ece3d1"/>
+<rect x="110" y="40" width="680" height="620" rx="4" fill="url(#lamp)"/>
+<rect x="110" y="40" width="680" height="620" rx="4" fill="none" stroke="#c7baa3" stroke-width="2"/>
+<g transform="translate(166 100)"><circle cx="26" cy="26" r="26" fill="#163f47"/><path d="M8 34 Q26 -2 44 34" stroke="#72e3d4" stroke-width="4" fill="none"/><circle cx="26" cy="16" r="6" fill="#ffd28a"/></g>
+<text x="234" y="118" font-family="Lato, sans-serif" font-weight="900" font-size="24" fill="#1a353b" letter-spacing="3">INSTITUTO AURORA</text>
+<text x="234" y="144" font-family="DejaVu Sans Mono, monospace" font-size="14" fill="#6d7a76" letter-spacing="2">CORRESPONDÊNCIA CONFIDENCIAL · 07/12/2018</text>
+<line x1="166" y1="174" x2="736" y2="174" stroke="#8f958f" stroke-width="2"/>
+<g font-family="Lato, sans-serif" font-size="27" fill="#253336">
+<text x="166" y="236"><tspan font-weight="700">De:</tspan> Otávio Salles</text>
+<text x="166" y="278"><tspan font-weight="700">Para:</tspan> Rui Nogueira</text>
+<text x="166" y="348">Rui,</text>
+<text x="166" y="404">A auditoria chega amanhã de manhã. Se ela encostar</text>
+<text x="166" y="444">na Ala Sul, queime tudo. Prontuários, frascos,</text>
+<text x="166" y="484">o que sobrou do Orval. Nada pode sair de lá.</text>
+<text x="166" y="544">Nada pode sobrar. Nem testemunha.</text>
+<text x="166" y="620" font-style="italic" font-size="34" fill="#1d2d31">Otávio</text>
+</g>
+<path d="M520 628 Q610 604 694 632" stroke="#1d2d31" stroke-width="3" fill="none"/>
+</g>
+<rect x="0" y="646" width="900" height="54" fill="#04090b" opacity=".9"/><text x="30" y="681" font-family="DejaVu Sans Mono, monospace" font-size="22" fill="#ffd28a">COFRE AURORA — DOCUMENTO 01/01</text>
+</svg>

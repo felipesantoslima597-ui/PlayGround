@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+<defs>
+  <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="blurS"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer></filter>
+  <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+  
+</defs>
+
+<rect width="900" height="700" fill="#131b1c"/>
+<rect x="0" y="0" width="900" height="700" fill="#1e2c2b"/>
+<g transform="rotate(-3 450 350)">
+<rect x="110" y="46" width="680" height="610" rx="8" fill="#e8e0cc"/>
+<clipPath id="clip"><rect x="122" y="72" width="656" height="560"/></clipPath>
+<rect x="60" y="92" width="52" height="26" rx="4" fill="#8d8f8a" opacity=".7"/><rect x="60" y="132" width="52" height="26" rx="4" fill="#8d8f8a" opacity=".7"/>
+<rect x="792" y="96" width="30" height="240" fill="#c9c1ad"/>
+<text x="160" y="118" font-family="Lato, sans-serif" font-weight="900" font-size="38" fill="#1f2d2e">INSTITUTO AURORA</text>
+<text x="160" y="154" font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#5d6a66" letter-spacing="2">ENSAIO CLÍNICO ORVAL-7 · FASE 3 · CONFIDENCIAL</text>
+<line x1="160" y1="176" x2="752" y2="176" stroke="#384746" stroke-width="3"/>
+<g font-family="Lato, sans-serif" fill="#23302f">
+<text x="162" y="222" font-size="25" font-weight="700">Data do ensaio</text><text x="430" y="222" font-size="25">07 / 12 / 2018</text>
+<text x="162" y="272" font-size="25" font-weight="700">Local</text><text x="430" y="272" font-size="25">Ala Sul — Bloco C, sala 3</text>
+<text x="162" y="322" font-size="25" font-weight="700">Participantes</text><text x="430" y="322" font-size="25">22 pacientes (sem termo)</text>
+<text x="162" y="372" font-size="25" font-weight="700">Dose inicial</text><text x="430" y="372" font-size="25">Orval 40 mg · via oral</text>
+<text x="162" y="422" font-size="25" font-weight="700">Efeitos relatados</text><text x="430" y="422" font-size="25">Sedação profunda · 4 paradas</text>
+</g>
+<line x1="160" y1="456" x2="752" y2="456" stroke="#a8a08d" stroke-width="2"/>
+<g font-family="DejaVu Sans Mono, monospace" font-size="20" fill="#43504e"><text x="160" y="492">AUTORIZADO POR: O. SALLES</text><text x="160" y="524">TESTEMUNHA: R. NOGUEIRA</text><text x="160" y="556">CÓPIA 03/04 — NÃO ANEXAR AO PRONTUÁRIO</text></g>
+<g transform="rotate(-9 620 560)"><rect x="492" y="504" width="262" height="86" rx="6" fill="none" stroke="#b6342e" stroke-width="7"/><text x="623" y="560" text-anchor="middle" font-family="Lato, sans-serif" font-weight="900" font-size="35" fill="#b6342e">USO EXPERIMENTAL</text></g>
+</g>
+<rect x="0" y="636" width="900" height="64" fill="#060b0d" opacity=".86"/><text x="40" y="677" font-family="DejaVu Sans Mono, monospace" font-size="25" fill="#ffd28a">FOTO 03 — “O primeiro teste foi em 07/12.”</text>
+
+<rect width="900" height="700" filter="url(#grain)" opacity=".55"/>
+<rect width="900" height="700" fill="url(#vig)"/>
+</svg>

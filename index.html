@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+  <meta name="theme-color" content="#041217">
+  <meta name="description" content="ÚLTIMA CONEXÃO — um thriller investigativo jogado pelo celular de uma jornalista desaparecida. Desbloqueie o aparelho, encontre as provas e decida o que fazer antes da meia-noite.">
+  <title>Última Conexão — Investigação interativa</title>
+  <link rel="icon" href="assets/art/icon-aurora.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <div class="stage-bg" aria-hidden="true"></div>
+    <div class="stage-glow" aria-hidden="true"></div>
+
+    <section class="stage-copy" aria-label="Sobre o jogo">
+      <div class="copy-top">
+        <span class="copy-eyebrow"><i></i> UM THRILLER INVESTIGATIVO NO SEU BOLSO</span>
+        <h1 class="copy-logo"><span>ÚLTIMA</span><strong>CONEXÃO</strong></h1>
+        <p class="copy-lead">Você encontrou o celular de <b>Lia Monteiro</b>. Ela desapareceu há seis dias. A bateria marca 17%. A meia-noite está chegando.</p>
+      </div>
+
+      <div class="copy-features" aria-label="Recursos">
+        <div><b>17</b><span>apps reais</span></div>
+        <div><b>06</b><span>provas</span></div>
+        <div><b>07</b><span>finais</span></div>
+        <div><b>auto</b><span>salvamento</span></div>
+      </div>
+
+      <div class="copy-howto">
+        <div class="howto-title">COMO JOGAR</div>
+        <ol>
+          <li><span>1</span><p>Desbloqueie o celular com o PIN <b>1812</b> — está no bilhete preso à capa.</p></li>
+          <li><span>2</span><p>Leia as mensagens de <b>M</b> e siga as pistas entre o calendário, a galeria, os arquivos, a câmera e o gravador.</p></li>
+          <li><span>3</span><p>Reúna provas no dossiê. Quando M ligar, decida o que fazer antes da meia-noite.</p></li>
+        </ol>
+      </div>
+
+      <div class="copy-foot">
+        <div class="copy-endings"><span class="endings-label">FINAIS DESCOBERTOS</span><span class="endings-pips" id="desktopEndingPips"></span><b id="desktopEndingsCount">0 / 7</b></div>
+        <p>Ficção interativa · v2.0 · progresso salvo neste aparelho</p>
+      </div>
+    </section>
+
+    <section class="stage-phone" aria-label="Celular de Lia Monteiro">
+      <div class="phone-shell">
+        <div class="phone-btn phone-btn-power" aria-hidden="true"></div>
+        <div class="phone-btn phone-btn-vol1" aria-hidden="true"></div>
+        <div class="phone-btn phone-btn-vol2" aria-hidden="true"></div>
+        <div class="phone-screen" id="phoneScreen">
+          <div class="punch-hole" aria-hidden="true"></div>
+          <div id="screenRoot" class="screen-root"></div>
+          <div id="modalRoot"></div>
+          <div id="callRoot"></div>
+          <div id="endingRoot"></div>
+          <div id="toastRoot" aria-live="polite"></div>
+        </div>
+      </div>
+      <div class="phone-shadow" aria-hidden="true"></div>
+    </section>
+  </div>
+
+  <noscript><div class="noscript">Ative o JavaScript para jogar ÚLTIMA CONEXÃO.</div></noscript>
+  <script src="data-core.js"></script>
+  <script src="data-world.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

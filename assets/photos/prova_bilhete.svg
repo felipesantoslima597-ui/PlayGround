@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+<defs>
+  <filter id="blur"><feGaussianBlur stdDeviation="14"/></filter>
+  <filter id="blurS"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".12"/></feComponentTransfer></filter>
+  <linearGradient id="vig" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".55"/></linearGradient>
+  
+</defs>
+
+<defs><linearGradient id="table" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241b16"/><stop offset="1" stop-color="#0b0e10"/></linearGradient>
+<radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf8a" stop-opacity=".5"/><stop offset="1" stop-color="#ffb45c" stop-opacity="0"/></radialGradient></defs>
+<rect width="900" height="700" fill="url(#table)"/>
+<circle cx="640" cy="180" r="360" fill="url(#lamp)"/>
+<g transform="rotate(-4 450 360)">
+<rect x="150" y="104" width="600" height="520" rx="6" fill="#e7dcc7"/>
+<rect x="150" y="104" width="600" height="520" rx="6" fill="none" stroke="#c9bda5" stroke-width="3"/>
+<line x1="150" y1="198" x2="750" y2="198" stroke="#b6a98f" stroke-width="3"/>
+<g fill="#9c8f77"><circle cx="200" cy="88" r="7"/><circle cx="260" cy="88" r="7"/><circle cx="320" cy="88" r="7"/><circle cx="380" cy="88" r="7"/><circle cx="440" cy="88" r="7"/><circle cx="500" cy="88" r="7"/><circle cx="560" cy="88" r="7"/><circle cx="620" cy="88" r="7"/><circle cx="680" cy="88" r="7"/></g>
+<g fill="#9c8f77"><circle cx="200" cy="636" r="7"/><circle cx="260" cy="636" r="7"/><circle cx="320" cy="636" r="7"/><circle cx="380" cy="636" r="7"/><circle cx="440" cy="636" r="7"/><circle cx="500" cy="636" r="7"/><circle cx="560" cy="636" r="7"/><circle cx="620" cy="636" r="7"/><circle cx="680" cy="636" r="7"/></g>
+<text x="190" y="166" font-family="Lato, sans-serif" font-weight="900" font-size="30" fill="#3a3630" letter-spacing="6">NÃO DEIXE COM ELES</text>
+<g font-family="Lato, sans-serif" font-style="italic" font-weight="700" fill="#1f2a2e">
+<text x="200" y="302" font-size="72">M NÃO É QUEM</text>
+<text x="230" y="394" font-size="72">VOCÊ PENSA.</text>
+<text x="200" y="496" font-size="56" fill="#9b2d2a">OUÇA A GRAVAÇÃO.</text>
+<text x="200" y="570" font-size="46" fill="#3c4a4c">— L.</text>
+</g>
+<path d="M430 120 L520 610" stroke="#9c8f77" stroke-opacity=".18" stroke-width="2"/></g>
+<rect x="0" y="636" width="900" height="64" fill="#050a0c" opacity=".85"/><text x="36" y="676" font-family="DejaVu Sans Mono, monospace" font-size="24" fill="#ffd28a">FOTO 06 — RECADO DEIXADO NO ÁLBUM</text>
+
+<rect width="900" height="700" filter="url(#grain)" opacity=".55"/>
+<rect width="900" height="700" fill="url(#vig)"/>
+</svg>
